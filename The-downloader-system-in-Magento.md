@@ -7,3 +7,5 @@ The arguments in your mage command line, it is parsed by shell scripts to pass i
     -d auto_prepend_file="" -d auto_append_file="" \
     $MAGE_ROOT_DIR/$MAGE_PHP_SCRIPT "$@"
 ``
+
+If we want to use mage.php directly, we can populate the default argument $argv with the command you want to use, then call the mage.php by URL in the browser.
