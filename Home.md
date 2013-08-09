@@ -15,5 +15,6 @@ Upgrade the magento from 1.4 to 1.7
 
 Mage_Core_Model_Resource_Setup  This class is used to run the sql directly or run the PHP scripts with SQL indirectly.
 
-4.Tips;
+4.Tips
+
 Use mysql command source and load to load the database or use PHPMYADMIN's copy database function to copy data structure and data itself.
