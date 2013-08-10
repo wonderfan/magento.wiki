@@ -5,6 +5,7 @@ Upgrade the magento from 1.4 to 1.7
    If it is necessary, i will compare the Magento connect mode with Mage command mode.
 
 2.After upgrade, come across following problem:
+
 -SQLSTATE[HY000]: General error: 1025 Error on rename
 -SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry
 -<initStatements>SET NAMES utf8 ;SET FOREIGN_KEY_CHECKS=0;SET UNIQUE_CHECKS=0;</initStatements>
