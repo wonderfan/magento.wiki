@@ -15,7 +15,7 @@ try{
 `
 require_once(self::getBaseDir() . DS . 'errors' . DS . 'report.php');
 `
-### error directory and mechanisam in Magento
+### Errors directory and mechanisam in Magento
 
 ***
 
