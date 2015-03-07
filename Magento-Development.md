@@ -4,6 +4,6 @@
 
 * Module Development
 
-### User Links
+### Useful Links
 
 - [PHP](www.php.org)
