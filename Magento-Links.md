@@ -1,7 +1,6 @@
-### Magento Development
+### Magento Service
 
 * Theme Development
-
 * Module Development
 
 
