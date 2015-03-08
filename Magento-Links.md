@@ -8,9 +8,11 @@
 
 - [hairlando](https://www.hairlando.de/)
 - [2wheel4](http://www.2wheel4.com/)
+- [replicafurniture](http://www.replicafurniture.com.au/)
 
 
 
-### Useful Links
+### Magento Useful Links
 
 - [PHP](www.php.org)
+- [Magento](http://www.magentocommerce.com/)
