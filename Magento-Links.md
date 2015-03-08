@@ -11,6 +11,12 @@
 - [replicafurniture](http://www.replicafurniture.com.au/)
 - [bridensolutions](http://www.bridensolutions.ca/)
 - [pacificstereo](http://www.pacificstereo.com/)
+- [trianglehealing](www.trianglehealing.com)
+- [simply-fashions](http://www.simply-fashions.com/)
+- [kahuvet](http://www.kahuvet.co.nz/)
+- [samedayprinting](http://www.samedayprinting.com/)
+- [datavideovirtualset](http://datavideovirtualset.com/)
+- [original-ssc](http://original-ssc.com/)
 
 
 
