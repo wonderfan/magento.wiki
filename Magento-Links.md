@@ -9,6 +9,7 @@
 - [hairlando](https://www.hairlando.de/)
 - [2wheel4](http://www.2wheel4.com/)
 - [replicafurniture](http://www.replicafurniture.com.au/)
+- [bridensolutions](http://www.bridensolutions.ca/)
 
 
 
