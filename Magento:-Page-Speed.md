@@ -33,4 +33,4 @@
 
 ### Use Magento performance modules
 
-    [varnish](http://www.magentocommerce.com/magento-connect/pagecache-powered-by-varnish.html)
+    http://www.magentocommerce.com/magento-connect/pagecache-powered-by-varnish.html
