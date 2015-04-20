@@ -1,0 +1,1 @@
+[The anatomy of resource model](https://github.com/wonderfan/magento/issues/10)
